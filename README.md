@@ -48,6 +48,3 @@ streamlit run dashboard.py
 
 ## 📚 Sumber Data
 Beijing Multi-Site Air Quality Data (PRSA), UCI Machine Learning Repository.
-
-## 👤 Penulis
-**Christian Imanuel Admojo** · ID Dicoding: `chrisimana`
