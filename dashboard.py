@@ -5,7 +5,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-st.set_page_config(page_title="Air Quality Dashboard", page_icon="🌫️", layout="wide")
+st.set_page_config(page_title="Air Quality Dashboard", layout="wide")
 SEASONS = ["Dingin", "Semi", "Panas", "Gugur"]
 CATS = ["Baik", "Sedang", "Buruk"]
 COLORS = {"Baik": "#54A24B", "Sedang": "#EECA3B", "Buruk": "#E45756"}

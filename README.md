@@ -2,7 +2,7 @@
 
 Analisis polusi PM2.5 di 12 stasiun Beijing (Maret 2013 - Februari 2017): kapan, di mana, dan dalam cuaca seperti apa udara paling buruk?
 
-🔗 **Dashboard:** ...
+🔗 **Dashboard:** https://chrisimana-air-quality-analysis.streamlit.app/
 
 ## 📌 Ringkasan Temuan
 
